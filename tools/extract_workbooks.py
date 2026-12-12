@@ -47,3 +47,5 @@ for filename in FILES:
     outpath = OUT / (safe + ".json")
     outpath.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"{filename}: {len(result['sheets'])} sheets -> {outpath} ({outpath.stat().st_size} bytes)")
+
+# Trigger extraction after workflow installation.
