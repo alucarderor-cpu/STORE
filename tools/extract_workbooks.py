@@ -49,3 +49,5 @@ for filename in FILES:
     print(f"{filename}: {len(result['sheets'])} sheets -> {outpath} ({outpath.stat().st_size} bytes)")
 
 # Trigger extraction after workflow installation.
+
+# Re-run extraction with the rebased commit workflow.
