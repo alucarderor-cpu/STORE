@@ -27,5 +27,6 @@ jobs:
           git add analysis-output/
           if ! git diff --cached --quiet; then
             git commit -m "Add extracted workbook data for ERP analysis"
+            git pull --rebase origin main
             git push
           fi
