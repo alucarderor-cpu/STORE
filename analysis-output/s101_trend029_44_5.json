@@ -1,0 +1,187 @@
+{
+  "file": "s101_trend029_44_5.xlsx",
+  "sheets": [
+    {
+      "name": "s101_trend029_44_5",
+      "max_row": 7,
+      "max_column": 9,
+      "merged_cells": [
+        "A1:I1"
+      ],
+      "cells": [
+        {
+          "cell": "A1",
+          "value": "Converted Date / Time : 28/10/2026 01:30:28 PM"
+        },
+        {
+          "cell": "A2",
+          "value": "D1"
+        },
+        {
+          "cell": "B2",
+          "value": "Schedule"
+        },
+        {
+          "cell": "C2",
+          "value": "s101_trend029_44_5"
+        },
+        {
+          "cell": "A3",
+          "value": "D20"
+        },
+        {
+          "cell": "B3",
+          "value": "Schedule length"
+        },
+        {
+          "cell": "C3",
+          "value": 12184
+        },
+        {
+          "cell": "A4",
+          "value": "T1_0"
+        },
+        {
+          "cell": "B4",
+          "value": "Path"
+        },
+        {
+          "cell": "C4",
+          "value": "Seq"
+        },
+        {
+          "cell": "D4",
+          "value": "EP"
+        },
+        {
+          "cell": "E4",
+          "value": "Count"
+        },
+        {
+          "cell": "F4",
+          "value": "CM"
+        },
+        {
+          "cell": "G4",
+          "value": "Picks"
+        },
+        {
+          "cell": "H4",
+          "value": "Cutbar 1"
+        },
+        {
+          "cell": "I4",
+          "value": "Cutbar 2"
+        },
+        {
+          "cell": "A5",
+          "value": "T1_1"
+        },
+        {
+          "cell": "B5",
+          "value": 1
+        },
+        {
+          "cell": "C5",
+          "value": 1
+        },
+        {
+          "cell": "D5",
+          "value": "as366fggrl02_148_12x25"
+        },
+        {
+          "cell": "E5",
+          "value": 1
+        },
+        {
+          "cell": "F5",
+          "value": 2508
+        },
+        {
+          "cell": "G5",
+          "value": 12000
+        },
+        {
+          "cell": "H5",
+          "value": 20
+        },
+        {
+          "cell": "I5",
+          "value": 20
+        },
+        {
+          "cell": "A6",
+          "value": "T1_4"
+        },
+        {
+          "cell": "B6",
+          "value": 2
+        },
+        {
+          "cell": "C6",
+          "value": 2
+        },
+        {
+          "cell": "D6",
+          "value": "as366fggrl02_148_12x25"
+        },
+        {
+          "cell": "E6",
+          "value": 1
+        },
+        {
+          "cell": "F6",
+          "value": 2508
+        },
+        {
+          "cell": "G6",
+          "value": 12000
+        },
+        {
+          "cell": "H6",
+          "value": 20
+        },
+        {
+          "cell": "I6",
+          "value": 20
+        },
+        {
+          "cell": "A7",
+          "value": "T1_7"
+        },
+        {
+          "cell": "B7",
+          "value": 3
+        },
+        {
+          "cell": "C7",
+          "value": 2
+        },
+        {
+          "cell": "D7",
+          "value": "as366fggrl02_148_16x22"
+        },
+        {
+          "cell": "E7",
+          "value": 11
+        },
+        {
+          "cell": "F7",
+          "value": 2511
+        },
+        {
+          "cell": "G7",
+          "value": 1056
+        },
+        {
+          "cell": "H7",
+          "value": 20
+        },
+        {
+          "cell": "I7",
+          "value": 20
+        }
+      ]
+    }
+  ]
+}
